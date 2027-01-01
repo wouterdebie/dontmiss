@@ -4,6 +4,7 @@ A native macOS menu-bar app that makes meetings hard to miss. Built with SwiftUI
 and AppKit, inspired by [In Your Face](https://www.inyourface.app/mac/).
 
 **Free and open source.** Website: [dontmiss.now](https://dontmiss.now).
+Made by [Wouter de Bie](https://evenflow.nl) at [Levee 9](https://levee9.com).
 Static website deployment and GCP hosting are documented in [site/README.md](site/README.md).
 
 ## Features
